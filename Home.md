@@ -1,7 +1,7 @@
 ```
 Author: yangfan
 Branch: homework
-Commit: 74dd94db916de4821875fc847d956a12bc889a52
+Commit: 36bfacdc3ae2603c5338e79bf117d6a181a597b9
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -10,29 +10,5 @@ Commit: 74dd94db916de4821875fc847d956a12bc889a52
 |  | Copy of the example (fill me) | Ls output test | ✅ |
 | Hello World! | Print correct string | Build succeeded | ✅ |
 |  |  | Print "Hello World!" | ✅ |
-|  |  | Style errors | ❌ |
-
-# Encountered errors
-
-<details><summary><b>Hello World! | Print correct string | Style errors</b></summary>
-
-**`stderr`**
-```apiblueprint
-./hello.cpp:7:  Could not find a newline character at the end of the file.  [whitespace/ending_newline] [5]
-
-```
-
-**`stdout`**
-```
-Done processing ./hello.cpp
-Category 'whitespace/ending_newline' errors found: 1
-Total errors found: 1
-
-```
-
---------
-
-</details>
-
 --------
 With ❤️ from Homework Bot 🤖
