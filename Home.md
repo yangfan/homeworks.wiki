@@ -1,7 +1,7 @@
 ```
 Author: yangfan
 Branch: hw2
-Commit: 044313c7d3e88d0570be8aa717c77942d4b85338
+Commit: 318c83ea9047eb479d5683a97411c19274c5dfe4
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -50,7 +50,6 @@ Please enter another adjective:
 
 Here is your description:
 You, the clever STL guru that eats UB for breakfast
-
 ```
 
 --------
@@ -94,7 +93,6 @@ Please enter another adjective:
 
 Here is your description:
 I, the clever coding beast that finds errors quicker than the compiler
-
 ```
 
 --------
